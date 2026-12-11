@@ -1,0 +1,24 @@
+name: Goal (owner)
+description: A goal for the agent team. The orchestrator breaks it into tasks.
+title: "[Goal] "
+labels: ["goal"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem are we solving, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What does "done" look like? How will we know it worked?
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Budget, deadlines, tech choices, things to avoid.

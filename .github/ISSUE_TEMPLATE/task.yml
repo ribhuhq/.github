@@ -1,0 +1,26 @@
+name: Task
+description: One small, reviewable piece of work for a single agent role.
+title: "[Task] "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role
+      options: [product, engineer, reviewer, docs, ops]
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Parent goal
+      placeholder: "#123"
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: A checklist the reviewer can verify.
+      value: |
+        - [ ]
+    validations:
+      required: true
